@@ -1,0 +1,19 @@
+{
+  "name": "factory-flow-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-route production scheduling, finite buffers and part-by-part blocking traces.",
+  "engines": {
+    "node": ">=20.18"
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "test": "npm run build && node --test",
+    "demo": "npm run build && node tools/flow.mjs",
+    "figures": "npm run build && node tools/figures.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

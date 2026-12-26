@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="588" viewBox="0 0 1100 588" role="img" aria-labelledby="title desc">
+<title id="title">Production timeline for 8 parts over 29 seconds</title>
+<desc id="desc">Each part has one row. U5 spends 8 seconds working or moving, 2 held on equipment and 6 in a buffer.</desc>
+<rect width="1100" height="588" rx="14" fill="#0b1524"/>
+<defs>
+      <pattern id="held" width="8" height="8" patternUnits="userSpaceOnUse">
+        <rect width="8" height="8" fill="#ff9365"/>
+        <path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" stroke="#913c21" stroke-width="1.5"/>
+      </pattern>
+      <pattern id="queue" width="7" height="7" patternUnits="userSpaceOnUse">
+        <rect width="7" height="7" fill="#f2d289"/><circle cx="3.5" cy="3.5" r="1" fill="#805b29"/>
+      </pattern>
+    </defs>
+<g font-family="Segoe UI, Arial, sans-serif" font-variant-numeric="tabular-nums">
+<text x="36" y="53" font-size="32" fill="#fffaf1" font-weight="600" text-anchor="start">Where each part spends its time</text>
+<text x="1062" y="52" font-size="23" fill="#fffaf1" font-weight="600" text-anchor="end">8 parts in 29 s</text>
+<rect x="36" y="83" width="27" height="16" rx="2" fill="#65d8ce"/>
+<text x="74" y="97" font-size="17" fill="#c2d0e0" font-weight="400" text-anchor="start">Processing or moving</text>
+<rect x="300" y="83" width="27" height="16" rx="2" fill="url(#held)"/>
+<text x="338" y="97" font-size="17" fill="#c2d0e0" font-weight="400" text-anchor="start">Held on equipment</text>
+<rect x="543" y="83" width="27" height="16" rx="2" fill="url(#queue)"/>
+<text x="581" y="97" font-size="17" fill="#c2d0e0" font-weight="400" text-anchor="start">Waiting in a buffer</text>
+<text x="1062" y="97" font-size="17" fill="#c2d0e0" font-weight="400" text-anchor="end">Snapshot at 8 s</text>
+<path d="M36 119H1064" stroke="#324457"/>
+<rect x="20" width="1060" y="324" height="39" rx="4" fill="#1c2b40"/>
+<path d="M87 163V480" stroke="#324457"/>
+<text x="87" y="151" font-size="15" fill="#c2d0e0" font-weight="400" text-anchor="middle">0 s</text>
+<path d="M240.9655172413793 163V480" stroke="#324457"/>
+<text x="240.9655172413793" y="151" font-size="15" fill="#c2d0e0" font-weight="400" text-anchor="middle">5 s</text>
+<path d="M394.9310344827586 163V480" stroke="#324457"/>
+<text x="394.9310344827586" y="151" font-size="15" fill="#c2d0e0" font-weight="400" text-anchor="middle">10 s</text>
+<path d="M548.8965517241379 163V480" stroke="#324457"/>
+<text x="548.8965517241379" y="151" font-size="15" fill="#c2d0e0" font-weight="400" text-anchor="middle">15 s</text>
+<path d="M702.8620689655172 163V480" stroke="#324457"/>
+<text x="702.8620689655172" y="151" font-size="15" fill="#c2d0e0" font-weight="400" text-anchor="middle">20 s</text>
+<path d="M856.8275862068965 163V480" stroke="#324457"/>
+<text x="856.8275862068965" y="151" font-size="15" fill="#c2d0e0" font-weight="400" text-anchor="middle">25 s</text>
+<text x="980" y="151" font-size="15" fill="#c2d0e0" font-weight="400" text-anchor="middle">29 s</text>
+<path d="M980 163V480" stroke="#324457"/>
+<text x="67" y="193.5" font-size="17" fill="#c2d0e0" font-weight="600" text-anchor="end">U1</text>
+<text x="1062" y="193.5" font-size="16" fill="#c2d0e0" font-weight="600" text-anchor="end">8 s</text>
+<rect x="87" y="179.5" width="246.34482758620686" height="16" fill="#65d8ce"/>
+<text x="67" y="232.5" font-size="17" fill="#c2d0e0" font-weight="600" text-anchor="end">U2</text>
+<text x="1062" y="232.5" font-size="16" fill="#c2d0e0" font-weight="600" text-anchor="end">11 s</text>
+<rect x="117.79310344827586" y="218.5" width="123.17241379310344" height="16" fill="#65d8ce"/>
+<rect x="240.9655172413793" y="218.5" width="61.586206896551744" height="16" fill="url(#queue)"/>
+<rect x="302.55172413793105" y="218.5" width="123.17241379310343" height="16" fill="#65d8ce"/>
+<text x="67" y="271.5" font-size="17" fill="#c2d0e0" font-weight="600" text-anchor="end">U3</text>
+<text x="1062" y="271.5" font-size="16" fill="#c2d0e0" font-weight="600" text-anchor="end">14 s</text>
+<rect x="148.58620689655172" y="257.5" width="123.17241379310346" height="16" fill="#65d8ce"/>
+<rect x="271.7586206896552" y="257.5" width="123.17241379310343" height="16" fill="url(#queue)"/>
+<rect x="394.9310344827586" y="257.5" width="123.17241379310349" height="16" fill="#65d8ce"/>
+<text x="67" y="310.5" font-size="17" fill="#c2d0e0" font-weight="600" text-anchor="end">U4</text>
+<text x="1062" y="310.5" font-size="16" fill="#c2d0e0" font-weight="600" text-anchor="end">17 s</text>
+<rect x="179.3793103448276" y="296.5" width="123.17241379310346" height="16" fill="#65d8ce"/>
+<rect x="302.55172413793105" y="296.5" width="184.75862068965517" height="16" fill="url(#queue)"/>
+<rect x="487.3103448275862" y="296.5" width="123.17241379310343" height="16" fill="#65d8ce"/>
+<text x="67" y="349.5" font-size="17" fill="#fffaf1" font-weight="600" text-anchor="end">U5</text>
+<text x="1062" y="349.5" font-size="16" fill="#fffaf1" font-weight="600" text-anchor="end">20 s</text>
+<rect x="210.17241379310343" y="331.5" width="123.17241379310343" height="24" fill="#65d8ce"/>
+<rect x="333.34482758620686" y="331.5" width="61.586206896551744" height="24" fill="url(#held)"/>
+<rect x="394.9310344827586" y="331.5" width="184.75862068965512" height="24" fill="url(#queue)"/>
+<rect x="579.6896551724137" y="331.5" width="123.17241379310349" height="24" fill="#65d8ce"/>
+<text x="67" y="388.5" font-size="17" fill="#c2d0e0" font-weight="600" text-anchor="end">U6</text>
+<text x="1062" y="388.5" font-size="16" fill="#c2d0e0" font-weight="600" text-anchor="end">23 s</text>
+<rect x="240.9655172413793" y="374.5" width="92.37931034482756" height="16" fill="#65d8ce"/>
+<rect x="333.34482758620686" y="374.5" width="61.586206896551744" height="16" fill="url(#held)"/>
+<rect x="394.9310344827586" y="374.5" width="30.793103448275872" height="16" fill="#65d8ce"/>
+<rect x="425.7241379310345" y="374.5" width="61.586206896551744" height="16" fill="url(#held)"/>
+<rect x="487.3103448275862" y="374.5" width="184.75862068965517" height="16" fill="url(#queue)"/>
+<rect x="672.0689655172414" y="374.5" width="123.17241379310349" height="16" fill="#65d8ce"/>
+<text x="67" y="427.5" font-size="17" fill="#c2d0e0" font-weight="600" text-anchor="end">U7</text>
+<text x="1062" y="427.5" font-size="16" fill="#c2d0e0" font-weight="600" text-anchor="end">26 s</text>
+<rect x="271.7586206896552" y="413.5" width="61.58620689655169" height="16" fill="#65d8ce"/>
+<rect x="333.34482758620686" y="413.5" width="61.586206896551744" height="16" fill="url(#held)"/>
+<rect x="394.9310344827586" y="413.5" width="30.793103448275872" height="16" fill="#65d8ce"/>
+<rect x="425.7241379310345" y="413.5" width="61.586206896551744" height="16" fill="url(#held)"/>
+<rect x="487.3103448275862" y="413.5" width="30.793103448275872" height="16" fill="#65d8ce"/>
+<rect x="518.1034482758621" y="413.5" width="61.58620689655163" height="16" fill="url(#held)"/>
+<rect x="579.6896551724137" y="413.5" width="184.75862068965523" height="16" fill="url(#queue)"/>
+<rect x="764.448275862069" y="413.5" width="123.17241379310349" height="16" fill="#65d8ce"/>
+<text x="67" y="466.5" font-size="17" fill="#c2d0e0" font-weight="600" text-anchor="end">U8</text>
+<text x="1062" y="466.5" font-size="16" fill="#c2d0e0" font-weight="600" text-anchor="end">29 s</text>
+<rect x="302.55172413793105" y="452.5" width="30.793103448275815" height="16" fill="#65d8ce"/>
+<rect x="333.34482758620686" y="452.5" width="61.586206896551744" height="16" fill="url(#held)"/>
+<rect x="394.9310344827586" y="452.5" width="30.793103448275872" height="16" fill="#65d8ce"/>
+<rect x="425.7241379310345" y="452.5" width="61.586206896551744" height="16" fill="url(#held)"/>
+<rect x="487.3103448275862" y="452.5" width="30.793103448275872" height="16" fill="#65d8ce"/>
+<rect x="518.1034482758621" y="452.5" width="61.58620689655163" height="16" fill="url(#held)"/>
+<rect x="579.6896551724137" y="452.5" width="30.79310344827593" height="16" fill="#65d8ce"/>
+<rect x="610.4827586206897" y="452.5" width="61.586206896551744" height="16" fill="url(#held)"/>
+<rect x="672.0689655172414" y="452.5" width="184.75862068965512" height="16" fill="url(#queue)"/>
+<rect x="856.8275862068965" y="452.5" width="123.17241379310349" height="16" fill="#65d8ce"/>
+<path d="M333.34482758620686 163V485" stroke="#0b1524" stroke-width="4"/>
+<path d="M333.34482758620686 163V485" stroke="#fffaf1" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M36 502H1064" stroke="#324457"/>
+<text x="36" y="537" font-size="20" fill="#fffaf1" font-weight="600" text-anchor="start">U5 on the line for 16 s</text>
+<text x="36" y="564" font-size="16" fill="#c2d0e0" font-weight="400" text-anchor="start">Entered at 4 s and finished at 20 s</text>
+<text x="1062" y="548" font-size="19" fill="#fffaf1" font-weight="600" text-anchor="end">8 s working or moving   /   2 s held   /   6 s queued</text>
+</g>
+</svg>

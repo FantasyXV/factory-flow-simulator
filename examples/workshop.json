@@ -1,0 +1,23 @@
+{
+  "batch": 8,
+  "feed": 1,
+  "stations": [
+    {
+      "kind": "conveyor",
+      "value": 1,
+      "sections": 4
+    },
+    {
+      "kind": "buffer",
+      "value": 2
+    },
+    {
+      "kind": "machine",
+      "value": 3
+    },
+    {
+      "kind": "inspect",
+      "value": 1
+    }
+  ]
+}

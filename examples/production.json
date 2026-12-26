@@ -1,0 +1,57 @@
+{
+  "batch": 24,
+  "feed": 1,
+  "stations": [
+    {
+      "kind": "conveyor",
+      "value": 1,
+      "sections": 4
+    },
+    {
+      "kind": "press",
+      "value": 1.5
+    },
+    {
+      "kind": "wash",
+      "value": 2
+    },
+    {
+      "kind": "buffer",
+      "value": 2
+    },
+    {
+      "kind": "machine",
+      "value": 3
+    },
+    {
+      "kind": "inspect",
+      "value": 1
+    },
+    {
+      "kind": "conveyor",
+      "value": 1,
+      "sections": 3
+    },
+    {
+      "kind": "label",
+      "value": 1
+    },
+    {
+      "kind": "buffer",
+      "value": 2
+    },
+    {
+      "kind": "pack",
+      "value": 2
+    },
+    {
+      "kind": "conveyor",
+      "value": 1,
+      "sections": 1
+    },
+    {
+      "kind": "inspect",
+      "value": 1
+    }
+  ]
+}
