@@ -6,7 +6,9 @@
 
 在這個八件的小例子裡，暫存區從兩格加到四格，輸送帶晚了三秒才堵住，整批仍然要 **29 秒**。把機台每件加工時間從三秒改為一秒，才把完工時間縮短到 **13 秒**。
 
-![八個零件的時間軸。U5 加工與移動共 8 秒，在輸送帶卡住 2 秒，在暫存區等了 6 秒。](docs/workshop.svg)
+[![八個零件的時間軸。U5 加工與移動共 8 秒，在輸送帶卡住 2 秒，在暫存區等了 6 秒。](docs/workshop.svg)](https://fantasyxv.github.io/zh/projects/digital-twin-factory/#compare-line)
+
+[比較 U5 在三條產線的時間軸](https://fantasyxv.github.io/zh/projects/digital-twin-factory/#compare-line)，再換成 U8，看看第一次堵塞移到哪裡。[用 TypeScript 重跑三組範例](https://fantasyxv.github.io/zh/code/#line)。
 
 ## 打開三次模擬
 

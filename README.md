@@ -6,7 +6,9 @@
 
 With eight parts, doubling the buffer delays the first stoppage by three seconds. The batch still takes **29 seconds**. Shortening the machining cycle from three seconds to one cuts the total to **13 seconds**.
 
-![Timeline for the eight-part example. U5 spends eight seconds processing or moving, two stuck on the belt and six in a queue.](docs/workshop.svg)
+[![Timeline for the eight-part example. U5 spends eight seconds processing or moving, two stuck on the belt and six in a queue.](docs/workshop.svg)](https://fantasyxv.github.io/projects/digital-twin-factory/#compare-line)
+
+[Follow U5 through all three lines](https://fantasyxv.github.io/projects/digital-twin-factory/#compare-line). Try U8 to see where the first blockage moved. [Run the same examples in TypeScript](https://fantasyxv.github.io/code/#line).
 
 ## Try the three runs
 
